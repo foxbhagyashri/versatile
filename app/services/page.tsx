@@ -1,70 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import {
-  ArrowRight,
-  Check,
-  CodeXml,
-  Headphones,
-  Palette,
-  Plus,
-  Rocket,
-  Search,
-  Smartphone,
-  type LucideIcon,
-} from "lucide-react";
-import PageShell from "../PageShell";
+import { ArrowRight, ArrowUpRight, Check, Plus } from "lucide-react";
+import PageShell from "../_components/PageShell";
+import { serviceCards } from "../_components/serviceCards";
 
 export const metadata: Metadata = {
   title: "Services – DesignHub",
   description:
     "Website design, React development, SEO and launch support from the DesignHub team.",
+  alternates: { canonical: "/services" },
 };
-
-type Service = {
-  title: string;
-  text: string;
-  Icon: LucideIcon;
-  points: string[];
-};
-
-const services: Service[] = [
-  {
-    title: "Website Design",
-    Icon: Palette,
-    text: "Modern, conversion-focused layouts that match your brand from the first scroll.",
-    points: ["Custom UI design", "Design system and tokens", "Motion and interactions"],
-  },
-  {
-    title: "React Development",
-    Icon: CodeXml,
-    text: "Clean, scalable Next.js and React builds your team can extend with confidence.",
-    points: ["Reusable components", "Tailwind CSS styling", "Performance tuned"],
-  },
-  {
-    title: "Responsive Design",
-    Icon: Smartphone,
-    text: "Every page adapts cleanly to phones, tablets and wide desktops.",
-    points: ["Mobile-first approach", "Cross-browser testing", "Touch-friendly UI"],
-  },
-  {
-    title: "SEO Optimization",
-    Icon: Search,
-    text: "Semantic structure and fast pages that help you get found in search.",
-    points: ["Technical SEO setup", "Meta and schema markup", "Core Web Vitals"],
-  },
-  {
-    title: "Launch & Deployment",
-    Icon: Rocket,
-    text: "We take your site from finished design to live, secure and monitored.",
-    points: ["Hosting setup", "Domain and SSL", "Analytics integration"],
-  },
-  {
-    title: "Support & Maintenance",
-    Icon: Headphones,
-    text: "Ongoing updates and quick help so your site keeps running smoothly.",
-    points: ["Bug fixes", "Content updates", "Priority response"],
-  },
-];
 
 const steps = [
   { title: "Discover", text: "We learn your goals, audience and what success looks like." },
@@ -102,40 +47,46 @@ export default function ServicesPage() {
       {/* Services grid */}
       <section id="services" className="px-4 py-16 sm:px-6 lg:px-[72px]">
         <ul className="mx-auto grid max-w-[1800px] gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {services.map(({ title, text, Icon, points }, i) => (
-            <li
-              key={title}
-              className="group relative overflow-hidden rounded-[36px] bg-white p-8 shadow-[0_10px_40px_rgba(185,128,108,0.08)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_28px_70px_rgba(120,90,160,0.18)] sm:p-10"
-            >
-              <span
-                aria-hidden="true"
-                className="pointer-events-none absolute -bottom-6 -right-2 select-none font-display text-[150px] font-black leading-none text-[#f3ece8] transition-colors duration-300 group-hover:text-[#ece3f2]"
+          {serviceCards.map(({ slug, href, title, text, Icon, points }, i) => (
+            <li key={slug}>
+              <Link
+                href={href}
+                className="group relative block h-full overflow-hidden rounded-[36px] bg-white p-8 shadow-[0_10px_40px_rgba(185,128,108,0.08)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_28px_70px_rgba(120,90,160,0.18)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9cc8b4] sm:p-10"
               >
-                {String(i + 1).padStart(2, "0")}
-              </span>
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -bottom-6 -right-2 select-none font-display text-[150px] font-black leading-none text-[#f3ece8] transition-colors duration-300 group-hover:text-[#ece3f2]"
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </span>
 
-              <span className="relative grid h-20 w-20 place-items-center rounded-[22px] bg-[#f4f5f7] text-[#2f2523] ring-1 ring-black/5 transition-all duration-300 group-hover:scale-110 group-hover:bg-[#e8b8a5] group-hover:text-white group-hover:shadow-[0_14px_30px_rgba(232,184,165,0.55)]">
-                <Icon size={34} strokeWidth={1.5} />
-              </span>
+                <span className="relative grid h-20 w-20 place-items-center rounded-[22px] bg-[#f4f5f7] text-[#2f2523] ring-1 ring-black/5 transition-all duration-300 group-hover:scale-110 group-hover:bg-[#e8b8a5] group-hover:text-white group-hover:shadow-[0_14px_30px_rgba(232,184,165,0.55)]">
+                  <Icon size={34} strokeWidth={1.5} />
+                </span>
 
-              <h2 className="relative mt-10 font-display text-[28px] font-bold leading-tight text-[#2f2523]">
-                {title}
-              </h2>
-              <p className="relative mt-3 text-[17px] font-medium leading-relaxed text-[#5a4f4b]">
-                {text}
-              </p>
+                <h2 className="relative mt-10 font-display text-[28px] font-bold leading-tight text-[#2f2523]">
+                  {title}
+                </h2>
+                <p className="relative mt-3 text-[17px] font-medium leading-relaxed text-[#5a4f4b]">
+                  {text}
+                </p>
 
-              <ul className="relative mt-6 space-y-2.5">
-                {points.map((p) => (
-                  <li
-                    key={p}
-                    className="flex items-center gap-3 text-[15px] font-semibold text-[#4a3b38]"
-                  >
-                    <Check size={17} className="shrink-0 text-[#9cc8b4]" />
-                    {p}
-                  </li>
-                ))}
-              </ul>
+                <ul className="relative mt-6 space-y-2.5">
+                  {points.map((p) => (
+                    <li
+                      key={p}
+                      className="flex items-center gap-3 text-[15px] font-semibold text-[#4a3b38]"
+                    >
+                      <Check size={17} className="shrink-0 text-[#9cc8b4]" />
+                      {p}
+                    </li>
+                  ))}
+                </ul>
+
+                <span className="relative mt-8 inline-flex items-center gap-1.5 text-[15px] font-bold text-[#c98f79] group-hover:text-[#7a5249]">
+                  Learn more <ArrowUpRight size={17} />
+                </span>
+              </Link>
             </li>
           ))}
         </ul>

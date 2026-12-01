@@ -1,28 +1,13 @@
-import Header from "./Header";
-import Hero from "./Hero";
-import Marquee from "./Marquee";
-import Wordmark from "./Wordmark";
-import TechStack from "./TechStack";
-import CoreFeatures from "./CoreFeatures";
-import WhyDesignHub from "./WhyDesignHub";
-import Blog from "./Blog";
-import Components from "./Components";
-import Footer from "./Footer";
-import AboutPage from "./AboutPage";
-
-
-const links = [
-  { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
-  { label: "Demos", href: "/#demos" },
-  { label: "Features", href: "/#features" },
-  { label: "Why", href: "/#why" },
-  { label: "Pricing", href: "/#pricing" },
-  { label: "Blog", href: "/#blog" },
-  // ...Domain and Widgets stay the same
-];
-
-
+import Header from "./_components/Header";
+import Hero from "./_components/Hero";
+import Marquee from "./_components/Marquee";
+import Wordmark from "./_components/Wordmark";
+import TechStack from "./_components/TechStack";
+import CoreFeatures from "./_components/CoreFeatures";
+import WhyDesignHub from "./_components/WhyDesignHub";
+import Blog from "./_components/Blog";
+import Components from "./_components/Components";
+import Footer from "./_components/Footer";
 
 export default function Home() {
   return (

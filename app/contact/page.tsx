@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Phone, type LucideIcon } from "lucide-react";
-import PageShell from "../PageShell";
+import PageShell from "../_components/PageShell";
 import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact Us – DesignHub",
   description: "Get in touch with the DesignHub team. We reply within one business day.",
+  alternates: { canonical: "/contact" },
 };
 
 type Info = { title: string; value: string; href?: string; Icon: LucideIcon };

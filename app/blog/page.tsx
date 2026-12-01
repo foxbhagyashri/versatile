@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import PageShell from "../PageShell";
+import PageShell from "../_components/PageShell";
 import BlogList from "./BlogList";
 import { posts } from "../data/posts";
 
@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "Blog – DesignHub",
   description:
     "Insights on React templates, website design, SEO and digital growth from the DesignHub team.",
+  alternates: { canonical: "/blog" },
 };
 
 export default function BlogPage() {

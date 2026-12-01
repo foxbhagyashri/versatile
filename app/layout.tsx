@@ -1,6 +1,9 @@
 
+import type { Metadata } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 
 const display = Playfair_Display({
   subsets: ["latin"],
@@ -14,10 +17,14 @@ const sans = Plus_Jakarta_Sans({
   variable: "--font-sans",
 });
 
-export const metadata = {
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "DesignHub – Premium React Website Templates",
   description:
     "Premium React website templates and HTML agency templates.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function RootLayout({

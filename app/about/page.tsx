@@ -9,13 +9,14 @@ import {
   Target,
   type LucideIcon,
 } from "lucide-react";
-import Header from "../Header";
-import Footer from "../Footer";
+import Header from "../_components/Header";
+import Footer from "../_components/Footer";
 
 export const metadata: Metadata = {
   title: "About Us – DesignHub",
   description:
     "Learn about DesignHub, the team behind premium React and HTML website templates.",
+  alternates: { canonical: "/about" },
 };
 
 const stats = [
