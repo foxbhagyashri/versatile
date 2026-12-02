@@ -9,10 +9,10 @@ import {
 } from "lucide-react";
 
 const tones = {
-  lavender: "bg-[#dcd9fb] text-[#3b3670] shadow-[0_10px_24px_rgba(124,116,220,0.22)]",
-  lime: "bg-[#eef4c4] text-[#4b5424] shadow-[0_10px_24px_rgba(170,186,70,0.22)]",
-  peach: "bg-[#fbd9c6] text-[#6b3f2e] shadow-[0_10px_24px_rgba(232,150,110,0.25)]",
-  pink: "bg-[#fcd6da] text-[#7a3a44] shadow-[0_10px_24px_rgba(232,120,135,0.22)]",
+  lavender: "bg-[#eef2fb] text-[#001e5e] border border-[#dce4f5] shadow-[0_10px_24px_rgba(0,30,94,0.12)]",
+  lime: "bg-[#001e5e] text-white shadow-[0_10px_24px_rgba(0,30,94,0.25)]",
+  peach: "bg-[#fde8e8] text-[#eb0205] border border-[#fbd0d0] shadow-[0_10px_24px_rgba(235,2,5,0.14)]",
+  pink: "bg-[#eb0205] text-white shadow-[0_10px_24px_rgba(235,2,5,0.28)]",
 } as const;
 
 const demos: {
@@ -31,28 +31,28 @@ const demos: {
 
 export default function Hero() {
   return (
-    <section className="mx-auto grid max-w-[1800px] items-center gap-16 overflow-x-clip px-4 pb-24 pt-16 sm:px-6 lg:grid-cols-2 lg:px-[72px] lg:pt-20">
+    <section className="mx-auto grid max-w-[1800px] items-center gap-12 overflow-x-clip px-4 pb-12 pt-8 sm:px-6 lg:grid-cols-2 lg:px-[72px] lg:pt-12">
       {/* Copy */}
       <div>
-        <span className="inline-flex items-center gap-2 rounded-full border border-[#ecdcd3] bg-white/60 px-5 py-3 text-[14px] font-extrabold uppercase tracking-[0.14em] text-[#5a4a46]">
-          <Sparkles size={16} className="text-[#e8b8a5]" />
+        <span className="inline-flex items-center gap-2 rounded-full border border-[#dce4f5] bg-white/80 px-5 py-3 text-[14px] font-extrabold uppercase tracking-[0.14em] text-[#001e5e] shadow-sm">
+          <Sparkles size={16} className="text-[#eb0205]" />
           Motion-driven template system
         </span>
 
-        <h1 className="mt-8 bg-gradient-to-r from-[#5c4b46] to-[#4a5a52] bg-clip-text font-display text-[clamp(44px,6.2vw,104px)] font-black leading-[1.02] tracking-tight text-transparent">
+        <h1 className="mt-8 bg-gradient-to-r from-[#001e5e] via-[#0a2e7a] to-[#eb0205] bg-clip-text font-display text-[clamp(44px,6.2vw,104px)] font-black leading-[1.02] tracking-tight text-transparent">
           Premium React Website Templates &amp; HTML Agency Templates
         </h1>
 
         <div className="mt-10 flex flex-wrap gap-4">
           <a
             href="#demos"
-            className="inline-flex items-center rounded-full bg-[#e8b8a5] px-8 py-4 text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(232,184,165,0.55)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#dfa690]"
+            className="inline-flex items-center rounded-full bg-[#eb0205] px-8 py-4 text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(235,2,5,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#c90204]"
           >
             Explore demos
           </a>
           <a
-            href="#pricing"
-            className="inline-flex items-center rounded-full border border-[#e3cfc4] bg-white/60 px-8 py-4 text-[17px] font-bold text-[#4a3b38] transition-all duration-200 hover:-translate-y-0.5 hover:bg-white"
+            href="/pricing"
+            className="inline-flex items-center rounded-full border border-[#dce4f5] bg-white/80 px-8 py-4 text-[17px] font-bold text-[#001e5e] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#001e5e] hover:bg-white"
           >
             View pricing
           </a>
@@ -63,13 +63,13 @@ export default function Hero() {
       <div aria-label="Available demos" className="flex justify-center">
         <div className="relative aspect-square w-full max-w-[620px]">
           {/* Rings */}
-          <span className="absolute inset-0 rounded-full border border-dashed border-[#e3d3ca]" />
-          <span className="absolute inset-[10%] rounded-full border border-dashed border-[#e3d3ca]" />
+          <span className="absolute inset-0 rounded-full border border-dashed border-[#c8d4ec]" />
+          <span className="absolute inset-[10%] rounded-full border border-dashed border-[#c8d4ec]" />
 
           {/* Core */}
-          <div className="absolute left-1/2 top-1/2 grid aspect-square w-[38%] -translate-x-1/2 -translate-y-1/2 place-content-center rounded-full bg-white/80 text-center shadow-[0_20px_50px_rgba(185,128,108,0.18)] backdrop-blur">
-            <strong className="text-5xl font-extrabold text-[#2f2523]">6+</strong>
-            <span className="mt-2 px-4 text-[13px] font-extrabold uppercase leading-snug tracking-[0.14em] text-[#3f322f]">
+          <div className="absolute left-1/2 top-1/2 grid aspect-square w-[38%] -translate-x-1/2 -translate-y-1/2 place-content-center rounded-full border border-[#dce4f5] bg-white/90 text-center shadow-[0_20px_50px_rgba(0,30,94,0.16)] backdrop-blur">
+            <strong className="text-5xl font-extrabold text-[#eb0205]">6+</strong>
+            <span className="mt-2 px-4 text-[13px] font-extrabold uppercase leading-snug tracking-[0.14em] text-[#001e5e]">
               Launch-ready demos
             </span>
           </div>

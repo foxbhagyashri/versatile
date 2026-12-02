@@ -14,7 +14,7 @@ const subjects = [
 ];
 
 const field =
-  "w-full rounded-2xl border border-[#ecdcd3] bg-white px-5 py-4 text-[16px] font-medium text-[#2f2523] outline-none transition placeholder:text-[#b8a59d] focus:border-[#e8b8a5] focus:ring-4 focus:ring-[#e8b8a5]/25";
+  "w-full rounded-2xl border border-[#dce4f5] bg-white px-5 py-4 text-[16px] font-medium text-[#001e5e] outline-none transition placeholder:text-[#8a99b8] focus:border-[#eb0205] focus:ring-4 focus:ring-[#eb0205]/15";
 
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -48,18 +48,18 @@ export default function ContactForm() {
 
   if (status === "sent") {
     return (
-      <div className="grid place-items-center rounded-[36px] bg-white p-10 text-center shadow-[0_10px_40px_rgba(185,128,108,0.10)] sm:p-14">
-        <CheckCircle2 size={56} className="text-[#9cc8b4]" />
-        <h2 className="mt-6 font-display text-[32px] font-bold text-[#2f2523]">
+      <div className="grid place-items-center rounded-[36px] border border-[#dce4f5] bg-white p-10 text-center shadow-[0_10px_40px_rgba(0,30,94,0.10)] sm:p-14">
+        <CheckCircle2 size={56} className="text-[#eb0205]" />
+        <h2 className="mt-6 font-display text-[32px] font-bold text-[#001e5e]">
           Message sent!
         </h2>
-        <p className="mt-3 max-w-sm text-[17px] font-medium text-[#5a4f4b]">
+        <p className="mt-3 max-w-sm text-[17px] font-medium text-[#4a5878]">
           Thanks for reaching out. We&rsquo;ll get back to you within one business day.
         </p>
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className="mt-8 rounded-full bg-[#3a2c28] px-7 py-3.5 text-[15px] font-bold text-white transition hover:-translate-y-0.5"
+          className="mt-8 rounded-full bg-[#001e5e] px-7 py-3.5 text-[15px] font-bold text-white transition hover:-translate-y-0.5 hover:bg-[#072a7a]"
         >
           Send another message
         </button>
@@ -70,25 +70,25 @@ export default function ContactForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="rounded-[36px] bg-white p-6 shadow-[0_10px_40px_rgba(185,128,108,0.10)] sm:p-10"
+      className="rounded-[36px] border border-[#dce4f5] bg-white p-6 shadow-[0_10px_40px_rgba(0,30,94,0.10)] sm:p-10"
     >
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="name" className="mb-2 block text-[14px] font-extrabold text-[#4a3b38]">
+          <label htmlFor="name" className="mb-2 block text-[14px] font-extrabold text-[#001e5e]">
             Full name
           </label>
           <input id="name" name="name" required minLength={2} placeholder="Jane Doe" className={field} />
         </div>
 
         <div>
-          <label htmlFor="email" className="mb-2 block text-[14px] font-extrabold text-[#4a3b38]">
+          <label htmlFor="email" className="mb-2 block text-[14px] font-extrabold text-[#001e5e]">
             Email
           </label>
           <input id="email" name="email" type="email" required placeholder="jane@example.com" className={field} />
         </div>
 
         <div className="sm:col-span-2">
-          <label htmlFor="subject" className="mb-2 block text-[14px] font-extrabold text-[#4a3b38]">
+          <label htmlFor="subject" className="mb-2 block text-[14px] font-extrabold text-[#001e5e]">
             Subject
           </label>
           <select id="subject" name="subject" defaultValue={subjects[0]} className={field}>
@@ -99,7 +99,7 @@ export default function ContactForm() {
         </div>
 
         <div className="sm:col-span-2">
-          <label htmlFor="message" className="mb-2 block text-[14px] font-extrabold text-[#4a3b38]">
+          <label htmlFor="message" className="mb-2 block text-[14px] font-extrabold text-[#001e5e]">
             Message
           </label>
           <textarea
@@ -125,7 +125,7 @@ export default function ContactForm() {
       </div>
 
       {status === "error" && (
-        <p role="alert" className="mt-5 text-[15px] font-semibold text-[#c0392b]">
+        <p role="alert" className="mt-5 text-[15px] font-semibold text-[#eb0205]">
           {error}
         </p>
       )}
@@ -133,7 +133,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#e8b8a5] px-8 py-4 text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(232,184,165,0.55)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#dfa690] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+        className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#eb0205] px-8 py-4 text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(235,2,5,0.32)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#c90204] disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
       >
         {status === "sending" ? "Sending..." : "Send message"}
         <Send size={18} />

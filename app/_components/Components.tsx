@@ -86,12 +86,12 @@ export default function Components() {
   };
 
   return (
-    <section id="components" className="px-4 pt-10 pb-24 sm:px-6 lg:px-[72px]">
+    <section id="components" className="px-4 pb-12 pt-6 sm:px-6 lg:px-[72px]">
       <div
         ref={panelRef}
         onMouseMove={handleMove}
         onMouseLeave={handleLeave}
-        className="relative mx-auto max-w-[1300px] overflow-hidden rounded-[40px] bg-gradient-to-b from-[#dc9d87] to-[#e8b8a5] px-5 py-16 shadow-[0_30px_80px_rgba(185,128,108,0.35)] sm:px-10 sm:py-20"
+        className="relative mx-auto max-w-[1300px] overflow-hidden rounded-[40px] bg-gradient-to-br from-[#001e5e] via-[#062a75] to-[#001544] px-5 py-16 shadow-[0_30px_80px_rgba(0,30,94,0.35)] sm:px-10 sm:py-20"
       >
         {/* Cursor ripple (sits behind the tiles) */}
         <div
@@ -102,7 +102,7 @@ export default function Components() {
           {rings.map((size, i) => (
             <span
               key={size}
-              className="absolute rounded-full border border-white/15 bg-white/[0.06]"
+              className="absolute rounded-full border border-[#eb0205]/25 bg-[#eb0205]/[0.06]"
               style={{
                 width: size,
                 height: size,
@@ -124,7 +124,7 @@ export default function Components() {
               <li key={label}>
                 <Link
                   href={href}
-                  className="group flex aspect-[1.15/1] flex-col items-center justify-center gap-4 rounded-[28px] border border-white/25 bg-white/[0.12] text-white/90 backdrop-blur-[2px] transition-all duration-300 hover:-translate-y-1.5 hover:border-white/50 hover:bg-white/25 hover:text-white hover:shadow-[0_18px_40px_rgba(120,60,40,0.25)]"
+                  className="group flex aspect-[1.15/1] flex-col items-center justify-center gap-4 rounded-[28px] border border-white/20 bg-white/[0.08] text-white/90 backdrop-blur-[2px] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#eb0205] hover:bg-[#eb0205] hover:text-white hover:shadow-[0_18px_40px_rgba(235,2,5,0.35)]"
                 >
                   <Icon
                     size={38}

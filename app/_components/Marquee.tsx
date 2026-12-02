@@ -17,17 +17,17 @@ export default function Marquee() {
   return (
     <div
       aria-label="Template features"
-      className="overflow-hidden border-y border-[#ecdcd3] bg-white/50 py-6 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]"
+      className="overflow-hidden border-y border-[#dce4f5] bg-white/70 py-4 [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]"
     >
       <ul className="flex w-max animate-marquee items-center hover:[animation-play-state:paused] motion-reduce:animate-none">
         {loop.map((text, i) => (
           <li
             key={i}
             aria-hidden={i >= items.length}
-            className="flex shrink-0 items-center gap-10 pr-10 font-display text-[28px] font-bold whitespace-nowrap text-[#5c4b46] sm:text-[34px]"
+            className="flex shrink-0 items-center gap-10 pr-10 font-display text-[28px] font-bold whitespace-nowrap text-[#001e5e] sm:text-[34px]"
           >
             {text}
-            <span className="h-2 w-2 rounded-full bg-[#e8b8a5]" aria-hidden="true" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#eb0205]" aria-hidden="true" />
           </li>
         ))}
       </ul>

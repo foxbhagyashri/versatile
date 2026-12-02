@@ -21,7 +21,7 @@ export default function Home() {
         <CoreFeatures />
         <WhyDesignHub />
         <Blog />
-        <Components />
+        {/* <Components /> */}
       </main>
       <Footer />
     </>

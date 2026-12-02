@@ -7,33 +7,33 @@ import { serviceCards } from "../_components/serviceCards";
 export const metadata: Metadata = {
   title: "Services – DesignHub",
   description:
-    "Website design, React development, SEO and launch support from the DesignHub team.",
+    "Social Media Marketing, Search Engine Optimization, Google Adwords, PPC Management, Bulk SMS, RCS SMS and Meta WhatsApp solutions.",
   alternates: { canonical: "/services" },
 };
 
 const steps = [
-  { title: "Discover", text: "We learn your goals, audience and what success looks like." },
-  { title: "Design", text: "Wireframes and visuals you can review and refine with us." },
-  { title: "Develop", text: "Clean, responsive code built on a reusable component system." },
-  { title: "Launch", text: "Testing, deployment and handover, with support after go-live." },
+  { title: "Audit", text: "We review your current reach, audience and conversion goals." },
+  { title: "Strategy", text: "Channel mix, ad creatives, keywords and messaging templates." },
+  { title: "Launch", text: "Verified campaign setup, tracking pixels and live rollout." },
+  { title: "Optimize", text: "Continuous A/B testing, reporting and ROI scaling." },
 ];
 
 const faqs = [
   {
-    q: "How long does a typical project take?",
-    a: "Most template-based projects launch in 1 to 3 weeks. Fully custom builds usually take 4 to 8 weeks, depending on scope.",
+    q: "How quickly can campaigns or messaging routes go live?",
+    a: "Bulk SMS routes can go live in 24 to 48 hours after DLT approval. Google Adwords, PPC, RCS SMS and Meta WhatsApp typically launch within 3 to 7 days.",
   },
   {
-    q: "Can you customize one of your existing demos?",
-    a: "Yes. Starting from a demo is the fastest route. We adjust the layout, colors, content and components to fit your brand.",
+    q: "Do you handle DLT and Meta Business verification?",
+    a: "Yes. We assist with DLT sender/template registration for SMS as well as Meta Business verification and template approvals for WhatsApp and RCS.",
   },
   {
-    q: "Do you offer support after launch?",
-    a: "Yes. Every project includes a support window, and ongoing maintenance plans are available.",
+    q: "Can we combine SEO, PPC and messaging together?",
+    a: "Yes. Many clients pair Google Adwords and SEO for lead generation with Meta WhatsApp or RCS SMS for instant follow-ups and higher conversions.",
   },
   {
-    q: "What technologies do you use?",
-    a: "Next.js, React, TypeScript and Tailwind CSS, with HTML/SCSS options for static sites.",
+    q: "How do you report campaign performance?",
+    a: "You receive clear reports covering impressions, clicks, cost per lead, delivery rates and conversions.",
   },
 ];
 
@@ -41,33 +41,33 @@ export default function ServicesPage() {
   return (
     <PageShell
       badge="Services"
-      title="Everything you need to launch with confidence"
-      subtitle="From design to deployment, we handle the details so you can focus on your business."
+      title="Performance marketing & business messaging built to convert"
+      subtitle="From Social Media Marketing, SEO and Google Adwords to Bulk SMS, RCS SMS and Meta WhatsApp automation."
     >
       {/* Services grid */}
-      <section id="services" className="px-4 py-16 sm:px-6 lg:px-[72px]">
+      <section id="services" className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
         <ul className="mx-auto grid max-w-[1800px] gap-6 md:grid-cols-2 xl:grid-cols-3">
           {serviceCards.map(({ slug, href, title, text, Icon, points }, i) => (
             <li key={slug}>
               <Link
                 href={href}
-                className="group relative block h-full overflow-hidden rounded-[36px] bg-white p-8 shadow-[0_10px_40px_rgba(185,128,108,0.08)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_28px_70px_rgba(120,90,160,0.18)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9cc8b4] sm:p-10"
+                className="group relative block h-full overflow-hidden rounded-[36px] border border-[#dce4f5] bg-white p-8 shadow-[0_10px_40px_rgba(0,30,94,0.08)] transition-all duration-300 hover:-translate-y-2 hover:border-[#eb0205]/40 hover:shadow-[0_28px_70px_rgba(0,30,94,0.16)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#eb0205] sm:p-10"
               >
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute -bottom-6 -right-2 select-none font-display text-[150px] font-black leading-none text-[#f3ece8] transition-colors duration-300 group-hover:text-[#ece3f2]"
+                  className="pointer-events-none absolute -bottom-6 -right-2 select-none font-display text-[150px] font-black leading-none text-[#eef2fb] transition-colors duration-300 group-hover:text-[#fde8e8]"
                 >
                   {String(i + 1).padStart(2, "0")}
                 </span>
 
-                <span className="relative grid h-20 w-20 place-items-center rounded-[22px] bg-[#f4f5f7] text-[#2f2523] ring-1 ring-black/5 transition-all duration-300 group-hover:scale-110 group-hover:bg-[#e8b8a5] group-hover:text-white group-hover:shadow-[0_14px_30px_rgba(232,184,165,0.55)]">
+                <span className="relative grid h-20 w-20 place-items-center rounded-[22px] bg-[#eef2fb] text-[#001e5e] ring-1 ring-[#dce4f5] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#eb0205] group-hover:text-white group-hover:shadow-[0_14px_30px_rgba(235,2,5,0.35)]">
                   <Icon size={34} strokeWidth={1.5} />
                 </span>
 
-                <h2 className="relative mt-10 font-display text-[28px] font-bold leading-tight text-[#2f2523]">
+                <h2 className="relative mt-10 font-display text-[28px] font-bold leading-tight text-[#001e5e]">
                   {title}
                 </h2>
-                <p className="relative mt-3 text-[17px] font-medium leading-relaxed text-[#5a4f4b]">
+                <p className="relative mt-3 text-[17px] font-medium leading-relaxed text-[#4a5878]">
                   {text}
                 </p>
 
@@ -75,15 +75,15 @@ export default function ServicesPage() {
                   {points.map((p) => (
                     <li
                       key={p}
-                      className="flex items-center gap-3 text-[15px] font-semibold text-[#4a3b38]"
+                      className="flex items-center gap-3 text-[15px] font-semibold text-[#001e5e]"
                     >
-                      <Check size={17} className="shrink-0 text-[#9cc8b4]" />
+                      <Check size={17} className="shrink-0 text-[#eb0205]" />
                       {p}
                     </li>
                   ))}
                 </ul>
 
-                <span className="relative mt-8 inline-flex items-center gap-1.5 text-[15px] font-bold text-[#c98f79] group-hover:text-[#7a5249]">
+                <span className="relative mt-8 inline-flex items-center gap-1.5 text-[15px] font-bold text-[#eb0205] group-hover:text-[#001e5e]">
                   Learn more <ArrowUpRight size={17} />
                 </span>
               </Link>
@@ -93,13 +93,13 @@ export default function ServicesPage() {
       </section>
 
       {/* Process */}
-      <section className="px-4 py-16 sm:px-6 lg:px-[72px]">
+      <section className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
         <div className="mx-auto max-w-[1800px]">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex rounded-full border border-[#e8d8cf] bg-white/60 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#4a3b38]">
+            <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
               How we work
             </span>
-            <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,72px)] font-black leading-[1.08] tracking-tight text-[#2b2523]">
+            <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,72px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
               A simple, clear process
             </h2>
           </div>
@@ -108,15 +108,15 @@ export default function ServicesPage() {
             {steps.map((s, i) => (
               <li
                 key={s.title}
-                className="rounded-[32px] border border-white/80 bg-[#fffaf6]/70 p-8 shadow-[0_8px_30px_rgba(185,128,108,0.06)]"
+                className="rounded-[32px] border border-[#dce4f5] bg-white/90 p-8 shadow-[0_8px_30px_rgba(0,30,94,0.06)]"
               >
-                <span className="grid h-14 w-14 place-items-center rounded-full bg-[#e8b8a5] text-[16px] font-extrabold text-white shadow-[0_8px_20px_rgba(232,184,165,0.5)]">
+                <span className="grid h-14 w-14 place-items-center rounded-full bg-[#eb0205] text-[16px] font-extrabold text-white shadow-[0_8px_20px_rgba(235,2,5,0.3)]">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <h3 className="mt-6 font-display text-[26px] font-bold text-[#2f2523]">
+                <h3 className="mt-6 font-display text-[26px] font-bold text-[#001e5e]">
                   {s.title}
                 </h3>
-                <p className="mt-3 text-[16px] font-medium leading-relaxed text-[#5a4f4b]">
+                <p className="mt-3 text-[16px] font-medium leading-relaxed text-[#4a5878]">
                   {s.text}
                 </p>
               </li>
@@ -126,9 +126,9 @@ export default function ServicesPage() {
       </section>
 
       {/* FAQ */}
-      <section className="px-4 py-16 sm:px-6 lg:px-[72px]">
+      <section className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
         <div className="mx-auto max-w-3xl">
-          <h2 className="text-center font-display text-[clamp(32px,4vw,56px)] font-black leading-[1.1] tracking-tight text-[#2b2523]">
+          <h2 className="text-center font-display text-[clamp(32px,4vw,56px)] font-black leading-[1.1] tracking-tight text-[#001e5e]">
             Frequently asked questions
           </h2>
 
@@ -136,16 +136,16 @@ export default function ServicesPage() {
             {faqs.map((f) => (
               <details
                 key={f.q}
-                className="group rounded-[28px] bg-white px-7 py-5 shadow-[0_8px_30px_rgba(185,128,108,0.08)]"
+                className="group rounded-[28px] border border-[#dce4f5] bg-white px-7 py-5 shadow-[0_8px_30px_rgba(0,30,94,0.08)]"
               >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[18px] font-bold text-[#2f2523] [&::-webkit-details-marker]:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[18px] font-bold text-[#001e5e] [&::-webkit-details-marker]:hidden">
                   {f.q}
                   <Plus
                     size={22}
-                    className="shrink-0 text-[#c98f79] transition-transform duration-300 group-open:rotate-45"
+                    className="shrink-0 text-[#eb0205] transition-transform duration-300 group-open:rotate-45"
                   />
                 </summary>
-                <p className="mt-4 text-[16px] font-medium leading-relaxed text-[#5a4f4b]">
+                <p className="mt-4 text-[16px] font-medium leading-relaxed text-[#4a5878]">
                   {f.a}
                 </p>
               </details>
@@ -155,17 +155,17 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA */}
-      <section className="px-4 pb-24 pt-8 sm:px-6 lg:px-[72px]">
-        <div className="mx-auto max-w-[1300px] rounded-[40px] bg-gradient-to-b from-[#dc9d87] to-[#e8b8a5] px-6 py-16 text-center shadow-[0_30px_80px_rgba(185,128,108,0.35)] sm:px-12 sm:py-20">
+      <section className="px-4 pb-14 pt-4 sm:px-6 lg:px-[72px]">
+        <div className="mx-auto max-w-[1300px] rounded-[40px] bg-gradient-to-br from-[#001e5e] via-[#062a75] to-[#001544] px-6 py-16 text-center shadow-[0_30px_80px_rgba(0,30,94,0.32)] sm:px-12 sm:py-20">
           <h2 className="text-[clamp(30px,4vw,56px)] font-extrabold leading-tight tracking-tight text-white">
             Have a project in mind?
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-[18px] font-medium text-white/90">
+          <p className="mx-auto mt-4 max-w-xl text-[18px] font-medium text-[#c8d5ef]">
             Tell us what you&rsquo;re building and we&rsquo;ll get back to you within one business day.
           </p>
           <Link
             href="/pricing"
-            className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-[17px] font-bold text-[#7a5249] shadow-lg transition-all duration-200 hover:-translate-y-0.5"
+            className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#eb0205] px-8 py-4 text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(235,2,5,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#c90204]"
           >
             Get started <ArrowRight size={18} />
           </Link>

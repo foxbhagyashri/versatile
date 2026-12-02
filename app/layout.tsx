@@ -1,6 +1,8 @@
 
 import type { Metadata } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
+import EnquiryProvider from "./_components/EnquiryProvider";
+import FloatingContact from "./_components/FloatingContact";
 import "./globals.css";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
@@ -34,7 +36,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${display.variable} ${sans.variable}`} suppressHydrationWarning>
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        <EnquiryProvider>{children}</EnquiryProvider>
+        <FloatingContact />
+      </body>
     </html>
   );
 }

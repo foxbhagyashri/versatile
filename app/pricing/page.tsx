@@ -7,7 +7,7 @@ import { serviceCards } from "../_components/serviceCards";
 export const metadata: Metadata = {
     title: "Pricing – DesignHub",
     description:
-        "Simple, transparent pricing for website design, React development, SEO and launch support.",
+        "Simple, transparent pricing for Social Media Marketing, SEO, Google Adwords, PPC Management, Bulk SMS, RCS SMS and Meta WhatsApp.",
     alternates: { canonical: "/pricing" },
 };
 
@@ -102,7 +102,7 @@ export default function Pricing() {
             subtitle="Pick a plan that fits your project, or add individual services as you need them."
         >
             {/* Plans */}
-            <section id="plans" className="px-4 py-16 sm:px-6 lg:px-[72px]">
+            <section id="plans" className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
                 <ul className="mx-auto grid max-w-[1400px] items-stretch gap-6 lg:grid-cols-3">
                     {plans.map((plan) => {
                         const dark = plan.popular;
@@ -110,19 +110,19 @@ export default function Pricing() {
                             <li
                                 key={plan.name}
                                 className={`relative flex flex-col rounded-[36px] p-8 sm:p-10 ${dark
-                                    ? "bg-[#3a2c28] text-white shadow-[0_30px_80px_rgba(58,44,40,0.35)] lg:-my-4"
-                                    : "bg-white text-[#2f2523] shadow-[0_10px_40px_rgba(185,128,108,0.08)]"
+                                    ? "bg-[#001e5e] text-white shadow-[0_30px_80px_rgba(0,30,94,0.32)] lg:-my-4"
+                                    : "border border-[#dce4f5] bg-white text-[#001e5e] shadow-[0_10px_40px_rgba(0,30,94,0.08)]"
                                     }`}
                             >
                                 {dark && (
-                                    <span className="absolute right-8 top-0 -translate-y-1/2 rounded-full bg-[#e8b8a5] px-4 py-1.5 text-[12px] font-extrabold uppercase tracking-[0.14em] text-[#3a2c28]">
+                                    <span className="absolute right-8 top-0 -translate-y-1/2 rounded-full bg-[#eb0205] px-4 py-1.5 text-[12px] font-extrabold uppercase tracking-[0.14em] text-white shadow-md">
                                         Most popular
                                     </span>
                                 )}
 
                                 <h2 className="font-display text-[28px] font-bold">{plan.name}</h2>
                                 <p
-                                    className={`mt-3 text-[16px] font-medium leading-relaxed ${dark ? "text-[#d9c9c2]" : "text-[#5a4f4b]"
+                                    className={`mt-3 text-[16px] font-medium leading-relaxed ${dark ? "text-[#c8d5ef]" : "text-[#4a5878]"
                                         }`}
                                 >
                                     {plan.description}
@@ -133,7 +133,7 @@ export default function Pricing() {
                                         {plan.price}
                                     </span>
                                     <span
-                                        className={`pb-1.5 text-[14px] font-semibold ${dark ? "text-[#b8a59d]" : "text-[#8a7a76]"
+                                        className={`pb-1.5 text-[14px] font-semibold ${dark ? "text-[#b8c7e6]" : "text-[#64748b]"
                                             }`}
                                     >
                                         {plan.note}
@@ -144,12 +144,12 @@ export default function Pricing() {
                                     {plan.features.map((f) => (
                                         <li
                                             key={f}
-                                            className={`flex items-center gap-3 text-[16px] font-semibold ${dark ? "text-white/90" : "text-[#4a3b38]"
+                                            className={`flex items-center gap-3 text-[16px] font-semibold ${dark ? "text-white/95" : "text-[#001e5e]"
                                                 }`}
                                         >
                                             <Check
                                                 size={18}
-                                                className={`shrink-0 ${dark ? "text-[#e8b8a5]" : "text-[#9cc8b4]"}`}
+                                                className={`shrink-0 ${dark ? "text-[#eb0205]" : "text-[#eb0205]"}`}
                                             />
                                             {f}
                                         </li>
@@ -159,8 +159,8 @@ export default function Pricing() {
                                 <Link
                                     href="/contact"
                                     className={`mt-10 flex items-center justify-center gap-2 rounded-full px-6 py-4 text-[16px] font-bold transition-all hover:-translate-y-0.5 ${dark
-                                        ? "bg-[#e8b8a5] text-[#3a2c28] hover:bg-[#f0c8b8]"
-                                        : "border border-[#e8d8cf] bg-[#fffaf6] text-[#2f2523] hover:bg-[#f7ece5]"
+                                        ? "bg-[#eb0205] text-white shadow-[0_10px_24px_rgba(235,2,5,0.35)] hover:bg-[#c90204]"
+                                        : "border border-[#dce4f5] bg-[#f5f8ff] text-[#001e5e] hover:border-[#001e5e] hover:bg-[#eef2fb]"
                                         }`}
                                 >
                                     {plan.cta} <ArrowRight size={18} />
@@ -172,16 +172,16 @@ export default function Pricing() {
             </section>
 
             {/* Individual services */}
-            <section className="px-4 py-16 sm:px-6 lg:px-[72px]">
+            <section className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
                 <div className="mx-auto max-w-[1400px]">
                     <div className="mx-auto max-w-3xl text-center">
-                        <span className="inline-flex rounded-full border border-[#e8d8cf] bg-white/60 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#4a3b38]">
+                        <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
                             À la carte
                         </span>
-                        <h2 className="mt-6 font-display text-[clamp(32px,4.4vw,60px)] font-black leading-[1.08] tracking-tight text-[#2b2523]">
+                        <h2 className="mt-6 font-display text-[clamp(32px,4.4vw,60px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
                             Need just one service?
                         </h2>
-                        <p className="mt-4 text-[18px] font-medium text-[#5a4f4b]">
+                        <p className="mt-4 text-[18px] font-medium text-[#4a5878]">
                             Every service can be booked on its own. Open one to see what is included.
                         </p>
                     </div>
@@ -191,25 +191,25 @@ export default function Pricing() {
                             <li key={slug}>
                                 <Link
                                     href={href}
-                                    className="group flex h-full items-center gap-5 rounded-[28px] bg-white p-6 shadow-[0_10px_40px_rgba(185,128,108,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_24px_60px_rgba(185,128,108,0.18)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9cc8b4]"
+                                    className="group flex h-full items-center gap-5 rounded-[28px] border border-[#dce4f5] bg-white p-6 shadow-[0_10px_40px_rgba(0,30,94,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#eb0205]/40 hover:shadow-[0_24px_60px_rgba(0,30,94,0.16)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#eb0205]"
                                 >
-                                    <span className="grid h-16 w-16 shrink-0 place-items-center rounded-[20px] bg-[#f4f5f7] text-[#2f2523] ring-1 ring-black/5 transition-all duration-300 group-hover:bg-[#e8b8a5] group-hover:text-white">
+                                    <span className="grid h-16 w-16 shrink-0 place-items-center rounded-[20px] bg-[#eef2fb] text-[#001e5e] ring-1 ring-[#dce4f5] transition-all duration-300 group-hover:bg-[#eb0205] group-hover:text-white">
                                         <Icon size={28} strokeWidth={1.5} />
                                     </span>
 
                                     <div className="min-w-0 flex-1">
-                                        <h3 className="font-display text-[20px] font-bold leading-tight text-[#2f2523]">
+                                        <h3 className="font-display text-[20px] font-bold leading-tight text-[#001e5e]">
                                             {title}
                                         </h3>
-                                        <p className="mt-1 text-[17px] font-extrabold text-[#c98f79]">{price}</p>
-                                        <p className="mt-1 flex items-center gap-1.5 text-[14px] font-semibold text-[#8a7a76]">
+                                        <p className="mt-1 text-[17px] font-extrabold text-[#eb0205]">{price}</p>
+                                        <p className="mt-1 flex items-center gap-1.5 text-[14px] font-semibold text-[#64748b]">
                                             <Clock size={14} /> {timeline}
                                         </p>
                                     </div>
 
                                     <ArrowUpRight
                                         size={20}
-                                        className="shrink-0 text-[#c98f79] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                                        className="shrink-0 text-[#eb0205] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                                     />
                                 </Link>
                             </li>
@@ -219,9 +219,9 @@ export default function Pricing() {
             </section>
 
             {/* FAQ */}
-            <section className="px-4 py-16 sm:px-6 lg:px-[72px]">
+            <section className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
                 <div className="mx-auto max-w-3xl">
-                    <h2 className="text-center font-display text-[clamp(32px,4vw,56px)] font-black leading-[1.1] tracking-tight text-[#2b2523]">
+                    <h2 className="text-center font-display text-[clamp(32px,4vw,56px)] font-black leading-[1.1] tracking-tight text-[#001e5e]">
                         Pricing questions
                     </h2>
 
@@ -229,16 +229,16 @@ export default function Pricing() {
                         {faqs.map((f) => (
                             <details
                                 key={f.q}
-                                className="group rounded-[28px] bg-white px-7 py-5 shadow-[0_8px_30px_rgba(185,128,108,0.08)]"
+                                className="group rounded-[28px] border border-[#dce4f5] bg-white px-7 py-5 shadow-[0_8px_30px_rgba(0,30,94,0.08)]"
                             >
-                                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[18px] font-bold text-[#2f2523] [&::-webkit-details-marker]:hidden">
+                                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[18px] font-bold text-[#001e5e] [&::-webkit-details-marker]:hidden">
                                     {f.q}
                                     <Plus
                                         size={22}
-                                        className="shrink-0 text-[#c98f79] transition-transform duration-300 group-open:rotate-45"
+                                        className="shrink-0 text-[#eb0205] transition-transform duration-300 group-open:rotate-45"
                                     />
                                 </summary>
-                                <p className="mt-4 text-[16px] font-medium leading-relaxed text-[#5a4f4b]">
+                                <p className="mt-4 text-[16px] font-medium leading-relaxed text-[#4a5878]">
                                     {f.a}
                                 </p>
                             </details>
@@ -248,17 +248,17 @@ export default function Pricing() {
             </section>
 
             {/* CTA */}
-            <section className="px-4 pb-24 pt-8 sm:px-6 lg:px-[72px]">
-                <div className="mx-auto max-w-[1300px] rounded-[40px] bg-gradient-to-b from-[#dc9d87] to-[#e8b8a5] px-6 py-16 text-center shadow-[0_30px_80px_rgba(185,128,108,0.35)] sm:px-12 sm:py-20">
+            <section className="px-4 pb-14 pt-4 sm:px-6 lg:px-[72px]">
+                <div className="mx-auto max-w-[1300px] rounded-[40px] bg-gradient-to-br from-[#001e5e] via-[#062a75] to-[#001544] px-6 py-16 text-center shadow-[0_30px_80px_rgba(0,30,94,0.32)] sm:px-12 sm:py-20">
                     <h2 className="text-[clamp(30px,4vw,56px)] font-extrabold leading-tight tracking-tight text-white">
                         Not sure which plan fits?
                     </h2>
-                    <p className="mx-auto mt-4 max-w-xl text-[18px] font-medium text-white/90">
+                    <p className="mx-auto mt-4 max-w-xl text-[18px] font-medium text-[#c8d5ef]">
                         Tell us about your project and we&rsquo;ll recommend the right option within one business day.
                     </p>
                     <Link
                         href="/contact"
-                        className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-8 py-4 text-[17px] font-bold text-[#7a5249] shadow-lg transition-all duration-200 hover:-translate-y-0.5"
+                        className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#eb0205] px-8 py-4 text-[17px] font-bold text-white shadow-[0_10px_24px_rgba(235,2,5,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#c90204]"
                     >
                         Request a quote <ArrowRight size={18} />
                     </Link>

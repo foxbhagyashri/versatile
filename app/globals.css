@@ -11,8 +11,8 @@ html {
 
 body {
   font-family: var(--font-sans), system-ui, sans-serif;
-  color: #3f322f;
-  background: linear-gradient(180deg, #fdf3ec 0%, #fdf6f1 40%, #fdf8f5 100%);
+  color: #001e5e;
+  background: linear-gradient(180deg, #f5f7fc 0%, #f8faff 45%, #ffffff 100%);
   min-height: 100vh;
 }
 

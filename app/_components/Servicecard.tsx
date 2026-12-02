@@ -115,35 +115,35 @@ function Card({ item, index, active, setActive }: CardProps) {
       tabIndex={0}
       data-feature={index}
       onFocus={() => setActive(index)}
-      className={`flex items-start gap-6 rounded-[36px] border border-l-[3px] p-7 outline-none transition-all duration-300 focus-visible:ring-2 focus-visible:ring-[#9cc8b4] sm:gap-8 sm:px-10 sm:py-9 ${isActive
-        ? "border-white border-l-[#9cc8b4] bg-white shadow-[0_24px_60px_rgba(185,128,108,0.18)]"
-        : "border-white/80 bg-[#fffaf6]/60 shadow-[0_8px_30px_rgba(185,128,108,0.06)]"
+      className={`flex items-start gap-6 rounded-[36px] border border-l-[3px] p-7 outline-none transition-all duration-300 focus-visible:ring-2 focus-visible:ring-[#eb0205] sm:gap-8 sm:px-10 sm:py-9 ${isActive
+        ? "border-[#dce4f5] border-l-[#eb0205] bg-white shadow-[0_24px_60px_rgba(0,30,94,0.16)]"
+        : "border-[#dce4f5] bg-white/80 shadow-[0_8px_30px_rgba(0,30,94,0.06)]"
         }`}
     >
       <span
         className={`grid h-[72px] w-[72px] shrink-0 place-items-center rounded-[22px] transition-all duration-300 sm:h-[84px] sm:w-[84px] ${isActive
-          ? "scale-110 bg-[#9cc8b4] text-white shadow-[0_12px_28px_rgba(156,200,180,0.55)]"
-          : "bg-[#eef3f6] text-[#3f4a50] shadow-[0_6px_18px_rgba(0,0,0,0.06)] ring-1 ring-black/5"
+          ? "scale-110 bg-[#eb0205] text-white shadow-[0_12px_28px_rgba(235,2,5,0.35)]"
+          : "bg-[#eef2fb] text-[#001e5e] shadow-[0_6px_18px_rgba(0,30,94,0.06)] ring-1 ring-[#dce4f5]"
           }`}
       >
         <Icon size={34} strokeWidth={1.5} />
       </span>
 
       <div className="min-w-0 pt-1">
-        <span className="text-[12px] font-extrabold tracking-[0.2em] text-[#8a7a76]">
+        <span className="text-[12px] font-extrabold tracking-[0.2em] text-[#64748b]">
           {String(index + 1).padStart(2, "0")}
         </span>
-        <h3 className="mt-2 font-display text-[26px] font-bold leading-tight text-[#2f2523] sm:text-[30px]">
+        <h3 className="mt-2 font-display text-[26px] font-bold leading-tight text-[#001e5e] sm:text-[30px]">
           {title}
         </h3>
-        <p className="mt-3 text-[17px] font-medium leading-relaxed text-[#5a4f4b] sm:text-[18px]">
+        <p className="mt-3 text-[17px] font-medium leading-relaxed text-[#4a5878] sm:text-[18px]">
           {text}
         </p>
 
         {href && (
           <Link
             href={href}
-            className="mt-5 inline-flex items-center gap-2 text-[15px] font-bold text-[#2f2523] transition-colors hover:text-[#9cc8b4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9cc8b4]"
+            className="mt-5 inline-flex items-center gap-2 text-[15px] font-bold text-[#001e5e] transition-colors hover:text-[#eb0205] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#eb0205]"
           >
             View service
             <ArrowRight size={18} strokeWidth={2} />
@@ -192,28 +192,28 @@ export default function CoreFeatures() {
     <section
       ref={sectionRef}
       id="features"
-      className="px-4 py-24 sm:px-6 lg:px-[72px]"
+      className="px-4 py-18 sm:px-6 lg:px-[72px]"
     >
       <div className="mx-auto max-w-[1800px]">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,4fr)_minmax(0,6fr)] lg:gap-20">
           {/* Left: sticky intro + timeline */}
           <div className="lg:sticky lg:top-28 lg:self-start">
-            <span className="inline-flex items-center rounded-full border border-[#e8d8cf] px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#4a3b38]">
+            <span className="inline-flex items-center rounded-full border border-[#dce4f5] px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
               Core Features
             </span>
 
-            <h2 className="mt-8 font-display text-[clamp(40px,4.6vw,76px)] font-extrabold leading-[1.08] tracking-tight text-[#2b2523]">
+            <h2 className="mt-8 font-display text-[clamp(40px,4.6vw,76px)] font-extrabold leading-[1.08] tracking-tight text-[#001e5e]">
               Best Startup &amp; SaaS Landing Page Templates
             </h2>
 
-            <p className="mt-8 max-w-[640px] text-[18px] font-medium leading-[1.75] text-[#5a4f4b] sm:text-[19px]">
+            <p className="mt-8 max-w-[640px] text-[18px] font-medium leading-[1.75] text-[#4a5878] sm:text-[19px]">
               Launch your startup with premium SaaS Landing Page Templates,
               Multipurpose Business HTML Templates, and Creative Agency React
               Templates.
             </p>
 
             {/* Timeline */}
-            <ul className="relative mt-10 hidden lg:block before:absolute before:bottom-0 before:left-[5px] before:top-0 before:w-px before:bg-[#e5d6cd]">
+            <ul className="relative mt-10 hidden lg:block before:absolute before:bottom-0 before:left-[5px] before:top-0 before:w-px before:bg-[#cdd8ef]">
               {visible.map((f, i) => {
                 const idx = start + i;
                 const isActive = idx === active;
@@ -224,14 +224,14 @@ export default function CoreFeatures() {
                   >
                     <span
                       className={`absolute left-[5px] top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full transition-all duration-300 ${isActive
-                        ? "h-3 w-3 bg-[#e8b8a5] ring-[8px] ring-[#e8b8a5]/25"
-                        : "h-2 w-2 bg-[#2b2523]"
+                        ? "h-3 w-3 bg-[#eb0205] ring-[8px] ring-[#eb0205]/25"
+                        : "h-2 w-2 bg-[#001e5e]"
                         }`}
                     />
                     <span
                       className={`text-[13px] font-extrabold uppercase tracking-[0.16em] transition-all duration-300 ${isActive
-                        ? "translate-x-2 text-[#e8b8a5]"
-                        : "text-[#2b2523]"
+                        ? "translate-x-2 text-[#eb0205]"
+                        : "text-[#001e5e]"
                         }`}
                     >
                       {f.label}
