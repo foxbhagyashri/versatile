@@ -8,7 +8,7 @@ export default function TechStack() {
       <div className="mx-auto max-w-[1800px]">
         {/* Heading */}
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="font-display text-[clamp(34px,4.6vw,68px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
+          <h2 className="font-display text-[clamp(34px,4.6vw,46px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
             Digital Marketing &amp; Messaging Services
           </h2>
           <p className="mt-6 text-lg font-medium leading-relaxed text-[#4a5878] sm:text-xl">

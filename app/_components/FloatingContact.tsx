@@ -2,8 +2,8 @@
 
 import { PhoneCall } from "lucide-react";
 
-const PHONE_NUMBER = "+910000000000";
-const WHATSAPP_NUMBER = "910000000000";
+const PHONE_NUMBER = "+919404429155";
+const WHATSAPP_NUMBER = "919404429155";
 const WHATSAPP_MESSAGE =
   "Hi, I would like to enquire about your digital marketing and messaging services.";
 

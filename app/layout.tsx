@@ -21,9 +21,9 @@ const sans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "DesignHub – Premium React Website Templates",
+  title: "Versatile Advertising – Digital Marketing Company in Akurdi, Pune",
   description:
-    "Premium React website templates and HTML agency templates.",
+    "Full-stack digital marketing company in Akurdi–PCMC, Pune with 9+ years of expertise and 200+ clients served.",
   alternates: {
     canonical: "/",
   },

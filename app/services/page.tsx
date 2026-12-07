@@ -99,7 +99,7 @@ export default function ServicesPage() {
             <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
               How we work
             </span>
-            <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,72px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
+            <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,46px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
               A simple, clear process
             </h2>
           </div>
@@ -128,7 +128,7 @@ export default function ServicesPage() {
       {/* FAQ */}
       <section className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
         <div className="mx-auto max-w-3xl">
-          <h2 className="text-center font-display text-[clamp(32px,4vw,56px)] font-black leading-[1.1] tracking-tight text-[#001e5e]">
+          <h2 className="text-center font-display text-[clamp(32px,4vw,46px)] font-black leading-[1.1] tracking-tight text-[#001e5e]">
             Frequently asked questions
           </h2>
 

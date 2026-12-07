@@ -20,6 +20,7 @@ const columns = [
         title: "Resources",
         links: [
             { label: "Components", href: "#components" },
+            { label: "Career", href: "/career" },
             { label: "Documentation", href: "#" },
             { label: "Changelog", href: "#" },
             { label: "Support", href: "#" },
@@ -27,11 +28,11 @@ const columns = [
     },
 ];
 
-const socials = ["Instagram", "X", "LinkedIn", "Dribbble"];
+const socials = ["Instagram", "Facebook", "LinkedIn"];
 
 function Logo() {
     return (
-        <img src="./versatile-adv-logo.png"></img>
+        <img src="/versatile-adv-logo.png"></img>
     );
 }
 
@@ -49,7 +50,7 @@ export default function Footer() {
 
     return (
         <footer className="px-4 pb-6 pt-6 sm:px-6 lg:px-[72px]">
-            <div className="relative mx-auto max-w-[1800px] overflow-hidden rounded-[40px] bg-[#001e5e] px-6 py-14 text-[#e2eaf8] shadow-[0_30px_80px_rgba(0,30,94,0.32)] sm:px-12 sm:py-20">
+            <div className="relative mx-auto max-w-[1800px] overflow-hidden rounded-[40px] bg-[#001e5e] px-6 py-8 text-[#e2eaf8] shadow-[0_30px_80px_rgba(0,30,94,0.32)] sm:px-12 sm:py-10">
                 {/* Decorative glow */}
                 <span
                     aria-hidden="true"
@@ -80,7 +81,7 @@ export default function Footer() {
 
                         <p
                             aria-live="polite"
-                            className={`mt-3 text-sm font-semibold text-[#fca5a5] transition-opacity ${sent ? "opacity-100" : "opacity-0"
+                            className={`mt-3 text-sm font-semibold text-white transition-opacity ${sent ? "opacity-100" : "opacity-0"
                                 }`}
                         >
                             Thanks! You&rsquo;re on the list.
@@ -124,8 +125,8 @@ export default function Footer() {
                                 </li>
                                 <li className="flex items-start gap-3">
                                     <Phone size={18} className="mt-1 shrink-0 text-[#eb0205]" />
-                                    <a href="tel:+910000000000" className="hover:text-white">
-                                        +91 00000 00000
+                                    <a href="tel:+919404429155" className="hover:text-white">
+                                        +91 94044 29155
                                     </a>
                                 </li>
                                 <li className="flex items-start gap-3">
@@ -138,7 +139,7 @@ export default function Footer() {
                 </div>
 
                 {/* Socials */}
-                <div className="relative mt-14 flex flex-wrap gap-3 border-t border-white/15 pt-8">
+                <div className="relative mt-9 flex flex-wrap gap-3 border-t border-white/15 pt-8">
                     {socials.map((s) => (
                         <a
                             key={s}
@@ -153,7 +154,7 @@ export default function Footer() {
                 {/* Bottom bar */}
                 <div className="relative mt-8 flex flex-col-reverse items-start justify-between gap-5 sm:flex-row sm:items-center">
                     <p className="text-[14px] font-medium text-[#b8c7e6]">
-                        &copy; {new Date().getFullYear()} DesignHub. All rights reserved.
+                        &copy; {new Date().getFullYear()} Fox Aircomm Pvt Ltd. All rights reserved.
                     </p>
 
                     <div className="flex items-center gap-6 text-[14px] font-semibold text-[#c8d5ef]">

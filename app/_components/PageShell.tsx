@@ -21,7 +21,7 @@ export default function PageShell({ badge, title, subtitle, children }: Props) {
                 {badge}
               </span>
             )}
-            <h1 className="mt-6 font-display text-[clamp(40px,5.6vw,88px)] font-black leading-[1.05] tracking-tight text-[#001e5e]">
+            <h1 className="mt-6 font-display text-[clamp(40px,5.6vw,56px)] font-black leading-[1.05] tracking-tight text-[#001e5e]">
               {title}
             </h1>
             {subtitle && (

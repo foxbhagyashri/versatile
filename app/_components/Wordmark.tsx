@@ -10,7 +10,7 @@ export default function Wordmark() {
         backgroundClip: "text",
       }}
     >
-      DESIGNHUB
+      VERSATILE
     </div>
   );
 }

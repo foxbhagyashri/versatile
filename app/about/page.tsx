@@ -79,7 +79,7 @@ export default function AboutPage() {
               About DesignHub
             </span>
 
-            <h1 className="mt-8 max-w-5xl font-display text-[clamp(44px,6.2vw,100px)] font-black leading-[1.04] tracking-tight text-[#001e5e]">
+            <h1 className="mt-8 max-w-5xl font-display text-[clamp(44px,6.2vw,56px)] font-black leading-[1.04] tracking-tight text-[#001e5e]">
               We build templates that make launching{" "}
               <span className="text-[#eb0205]">feel effortless.</span>
             </h1>
@@ -130,7 +130,7 @@ export default function AboutPage() {
               <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
                 Our Story
               </span>
-              <h2 className="mt-6 font-display text-[clamp(36px,4.4vw,68px)] font-extrabold leading-[1.08] tracking-tight text-[#001e5e]">
+              <h2 className="mt-6 font-display text-[clamp(36px,4.4vw,46px)] font-extrabold leading-[1.08] tracking-tight text-[#001e5e]">
                 From a side project to a template studio.
               </h2>
               <p className="mt-6 max-w-lg text-[18px] font-medium leading-[1.75] text-[#4a5878]">
@@ -170,7 +170,7 @@ export default function AboutPage() {
               <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
                 What we believe
               </span>
-              <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,72px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
+              <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,46px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
                 Values behind every pixel
               </h2>
             </div>
@@ -203,7 +203,7 @@ export default function AboutPage() {
               <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
                 The Team
               </span>
-              <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,72px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
+              <h2 className="mt-6 font-display text-[clamp(36px,4.8vw,46px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
                 The people behind DesignHub
               </h2>
             </div>

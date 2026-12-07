@@ -14,9 +14,10 @@ type NavItem = {
 
 const links: NavItem[] = [
   { label: "Home", href: "/" },
-  { label: "About", href: "/about" },
+  { label: "About Us", href: "/about" },
   { label: "Services", href: "/services" },
-  { label: "Contact", href: "/contact" },
+  { label: "Career", href: "/career" },
+  { label: "Contact Us", href: "/contact" },
   // { label: "Why", href: "/why" },
   { label: "Pricing", href: "/pricing" },
   { label: "Blog", href: "/blog" },
@@ -32,7 +33,7 @@ const links: NavItem[] = [
 
 function Logo() {
   return (
-    <img src="./versatile-adv-logo.png" alt="Versatile Advertisment" />
+    <img src="/versatile-adv-logo.png" alt="Versatile Advertisment" />
   );
 }
 

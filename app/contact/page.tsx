@@ -13,7 +13,7 @@ type Info = { title: string; value: string; href?: string; Icon: LucideIcon };
 
 const info: Info[] = [
   { title: "Email", value: "hello@designhub.com", href: "mailto:hello@designhub.com", Icon: Mail },
-  { title: "Phone", value: "+91 00000 00000", href: "tel:+910000000000", Icon: Phone },
+  { title: "Phone", value: "+91 94044 29155", href: "tel:+919404429155", Icon: Phone },
   { title: "Office", value: "Your Street, Your City, India", Icon: MapPin },
   { title: "Hours", value: "Mon – Fri, 9:00 – 18:00", Icon: Clock },
 ];

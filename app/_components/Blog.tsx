@@ -53,7 +53,7 @@ export default function Blog() {
                         Latest Blogs
                     </span>
 
-                    <h2 className="mt-6 font-display text-[clamp(38px,5vw,76px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
+                    <h2 className="mt-6 font-display text-[clamp(38px,5vw,46px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
                         Insights &amp; Digital Growth Articles
                     </h2>
 

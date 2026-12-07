@@ -178,7 +178,7 @@ export default function Pricing() {
                         <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
                             À la carte
                         </span>
-                        <h2 className="mt-6 font-display text-[clamp(32px,4.4vw,60px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
+                        <h2 className="mt-6 font-display text-[clamp(32px,4.4vw,46px)] font-black leading-[1.08] tracking-tight text-[#001e5e]">
                             Need just one service?
                         </h2>
                         <p className="mt-4 text-[18px] font-medium text-[#4a5878]">
@@ -221,7 +221,7 @@ export default function Pricing() {
             {/* FAQ */}
             <section className="px-4 py-10 sm:px-6 sm:py-12 lg:px-[72px]">
                 <div className="mx-auto max-w-3xl">
-                    <h2 className="text-center font-display text-[clamp(32px,4vw,56px)] font-black leading-[1.1] tracking-tight text-[#001e5e]">
+                    <h2 className="text-center font-display text-[clamp(32px,4vw,46px)] font-black leading-[1.1] tracking-tight text-[#001e5e]">
                         Pricing questions
                     </h2>
 

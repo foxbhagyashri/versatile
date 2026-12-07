@@ -27,7 +27,7 @@ export function useEnquiryModal() {
 }
 
 const fieldClass =
-  "w-full rounded-2xl border border-[#dce4f5] bg-white px-4 py-3 text-[15px] font-medium text-[#001e5e] outline-none transition placeholder:text-[#8a99b8] focus:border-[#eb0205] focus:ring-4 focus:ring-[#eb0205]/15";
+  "w-full rounded-2xl border border-[#dce4f5] bg-white px-2 py-2 text-[15px] font-medium text-[#001e5e] outline-none transition placeholder:text-[#8a99b8] focus:border-[#eb0205] focus:ring-4 focus:ring-[#eb0205]/15";
 
 export default function EnquiryProvider({ children }: { children: ReactNode }) {
   const [isOpen, setIsOpen] = useState(false);
@@ -117,7 +117,7 @@ export default function EnquiryProvider({ children }: { children: ReactNode }) {
               </span>
               <h2
                 id="enquiry-modal-title"
-                className="mt-3 pr-10 font-display text-[28px] font-black leading-tight text-white sm:text-[34px]"
+                className="mt-3 pr-10 font-display text-[25px] font-black leading-tight text-white sm:text-[30px]"
               >
                 Tell us about your project
               </h2>
@@ -204,7 +204,7 @@ export default function EnquiryProvider({ children }: { children: ReactNode }) {
                         id="enquiry-phone"
                         name="phone"
                         type="tel"
-                        placeholder="+91 00000 00000"
+                        placeholder="+91 94044 29155"
                         className={fieldClass}
                       />
                     </div>

@@ -73,7 +73,7 @@ export default function ServiceDetailView({
                 <span className="inline-flex rounded-full border border-[#dce4f5] bg-white/80 px-4 py-2 text-[12px] font-extrabold uppercase tracking-[0.16em] text-[#001e5e]">
                   Service
                 </span>
-                <h1 className="mt-4 font-display text-[clamp(38px,5.4vw,80px)] font-black leading-[1.05] tracking-tight text-[#001e5e]">
+                <h1 className="mt-4 font-display text-[clamp(38px,5.4vw,62px)] font-black leading-[1.05] tracking-tight text-[#001e5e]">
                   {title}
                 </h1>
               </div>
